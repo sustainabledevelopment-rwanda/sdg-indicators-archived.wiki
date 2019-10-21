@@ -1,0 +1,1 @@
+If you have any suggestions for this material, please feel free to [raise an issue](https://github.com/sustainabledevelopment-rwanda/sdg-indicators/issues); or if you have any additional questions that are not covered, please feel free to [contact us](http://statistics.gov.rw/contact-us).
