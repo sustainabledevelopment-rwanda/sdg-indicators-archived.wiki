@@ -56,8 +56,6 @@ Then if we introduce two levels it would go to something like (values just for i
 
 The idea is that the plot would start out with the all blank row (at the bottom) and then as you add disaggregations to the plot it would filter to show the right data.
 
-A full size demo data set can be [downloaded here](https://raw.githubusercontent.com/wiki/datasciencecampus/sdg-indicators/data/demo_indicator.csv)
-
 ## Units
 
 Some indicators are reported using different units of measure. A special column name, `Units` is used to capture this (see 9-2-1 as an example). The `Units` column is interpreted as a special top level disaggregation. You may only choose one at a time and it affects the chart axis labels. A Units column is not required if an indicator only includes one unit.
