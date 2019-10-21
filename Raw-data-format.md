@@ -1,7 +1,7 @@
 # How the Data Format Works
 
 These guidelines are for anyone wishing to supply a data set for an SDG indicator.
-For data guidance and troubleshooting, please visit [ONSDigital/sdg-data](https://github.com/ONSdigital/sdg-data/blob/develop/%23guidance/Data%20and%20metadata%20format.txt).
+For data guidance and troubleshooting, please visit [sustainabledevelopment-rwanda/sdg-data](https://github.com/sustainabledevelopment-rwanda/sdg-data/blob/develop/%23guidance/Data%20and%20metadata%20format.txt).
 
 ## Column Headings
 
